@@ -1,12 +1,12 @@
-EdgarTools: edgar 5.58.0
+EdgarTools: edgar 6.5.0
 access path: Company(cik).get_facts()
 companies probed: 30
-seconds per company: 0.59
-projected full-universe time: 21 min
-agree: 2473
-disagree: 597
-only edgartools: 48
-only current parser: 878
+seconds per company: 0.44
+projected full-universe time: 16 min
+agree: 2538
+disagree: 606
+only edgartools: 49
+only current parser: 891
 
 --- dataframe schema as returned ---
   revenue via Revenues: 18 rows

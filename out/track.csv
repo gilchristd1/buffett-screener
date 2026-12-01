@@ -46,3 +46,7 @@ first_seen,run_date,ticker,name,module,score,durability,moat,price,buy_price,own
 2026-09-11,2026-09-11,GOOG,,,,,,,,,,,dropped,no longer among the survivors (was watchlist)
 2026-09-11,2026-09-11,DKS,,,,,,,,,,,dropped,no longer among the survivors (was watchlist)
 2026-09-11,2026-09-11,ANF,,,,,,,,,,,dropped,no longer among the survivors (was cleared)
+2026-12-01,2026-12-01,CPRT,COPART INC,consumer,67.9,80.0,wide,31.95,19.55,0.0536,0.0600,no,watchlist,first appearance on the list
+2026-12-01,2026-12-01,CORT,CORCEPT THERAPEUTICS INC,healthcare,42.9,75.0,narrow,67.18,11.76,0.0153,0.0800,no,watchlist,first appearance on the list
+2026-09-11,2026-12-01,SFM,,,,,,,,,,,dropped,no longer among the survivors (was watchlist)
+2026-09-11,2026-12-01,DCI,,,,,,,,,,,dropped,no longer among the survivors (was watchlist)
